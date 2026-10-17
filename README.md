@@ -14,8 +14,10 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-I am currently a PhD student. My current work and research focus on Speech & Audio / Trustworthy AI / Data Hiding.
+I am currently a PhD student. My current work and research focus on Speech & Audio / (M)LLM Post-Training / Trustworthy AI.
 ## Research
+
+- LoOPSD: On-Policy Self-Distillation with Looped Teachers. _**Wei Fan***, Qingyue Yang*, Chao-Hong Tan, Qian Chen, Wen Wang, Xiangang Li, Kejiang Chen, Weiming Zhang, Nenghai Yu_. [[Paper](https://arxiv.org/abs/2610.18162)]
 
 - BareWave: Waveform-Native Flow-Matching Text-to-Speech. _**Wei Fan**, Chao-Hong Tan, Qian Chen, Wen Wang, Xiangang Li, Kejiang Chen, Weiming Zhang, Nenghai Yu_. [[Paper](http://arxiv.org/abs/2606.09048)][[Project Page](https://barewave.github.io/)]
 
