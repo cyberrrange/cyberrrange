@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 I am currently a PhD student. My current work and research focus on Speech & Audio / (M)LLM Post-Training / Trustworthy AI.
-## Research
+## Selected Research
 
 - LoOPSD: On-Policy Self-Distillation with Looped Teachers. _**Wei Fan***, Qingyue Yang*, Chao-Hong Tan, Qian Chen, Wen Wang, Xiangang Li, Kejiang Chen, Weiming Zhang, Nenghai Yu_. [[Paper](https://arxiv.org/abs/2610.18162)]
 
