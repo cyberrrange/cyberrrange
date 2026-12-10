@@ -19,7 +19,7 @@ I am currently a PhD student. My current work and research focus on Speech & Aud
 
 - LoOPSD: On-Policy Self-Distillation with Looped Teachers. _**Wei Fan***, Qingyue Yang*, Chao-Hong Tan, Qian Chen, Wen Wang, Xiangang Li, Kejiang Chen, Weiming Zhang, Nenghai Yu_. [[Paper](https://arxiv.org/abs/2610.18162)]
 
-- BareWave: Waveform-Native Flow-Matching Text-to-Speech. _**Wei Fan**, Chao-Hong Tan, Qian Chen, Wen Wang, Xiangang Li, Kejiang Chen, Weiming Zhang, Nenghai Yu_. [[Paper](http://arxiv.org/abs/2606.09048)][[Project Page](https://barewave.github.io/)]
+- BareWave: Waveform-Native Flow-Matching Text-to-Speech. _**Wei Fan**, Chao-Hong Tan, Qian Chen, Wen Wang, Xiangang Li, Kejiang Chen, Weiming Zhang, Nenghai Yu_. (AAAI 2027) [[Paper](http://arxiv.org/abs/2606.09048)][[Project Page](https://barewave.github.io/)]
 
 - De-AntiFake: Rethinking the Protective Perturbations Against Voice Cloning Attacks. _**Wei Fan**, Kejiang Chen, Chang Liu, Weiming Zhang, Nenghai Yu_. (ICML 2025)
 [[Paper](https://arxiv.org/abs/2507.02606)] [[Code](https://github.com/cyberrrange/De-AntiFake)] [[Project Page](https://de-antifake.github.io/)]
