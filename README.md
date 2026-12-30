@@ -14,19 +14,38 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-I am currently a PhD student. My current work and research focus on Speech & Audio / (M)LLM Post-Training / Trustworthy AI.
+I am currently a PhD student, expecting to graduate in June 2027. 
+
+Previously, I interned at **Alibaba Token Foundry** and **ByteDance Seed**.
+
+I have **broad research interests** in artificial intelligence. My previous work spans speech generation, LLM post-training, and trustworthy AI.
+
+I'm drawn to **open-ended problems** and unconventional ideas. Recently, I've been particularly interested in how intelligence emerges through computation, learning, and interaction with the physical world.
+
 ## Selected Research
 
-- LoOPSD: On-Policy Self-Distillation with Looped Teachers. _**Wei Fan***, Qingyue Yang*, Chao-Hong Tan, Qian Chen, Wen Wang, Xiangang Li, Kejiang Chen, Weiming Zhang, Nenghai Yu_. (ICLR 2027) [[Paper](https://arxiv.org/abs/2610.18162)]
+**LoOPSD: On-Policy Self-Distillation with Looped Teachers**  
+**Wei Fan**\*, Qingyue Yang\*, Chao-Hong Tan, Qian Chen, Wen Wang, Xiangang Li, Kejiang Chen, Weiming Zhang, Nenghai Yu  
+**ICLR 2027** · [Paper](https://arxiv.org/abs/2610.18162)  
+*Can a language model become its own teacher through additional computation?*
 
-- BareWave: Waveform-Native Flow-Matching Text-to-Speech. _**Wei Fan**, Chao-Hong Tan, Qian Chen, Wen Wang, Xiangang Li, Kejiang Chen, Weiming Zhang, Nenghai Yu_. (AAAI 2027) [[Paper](http://arxiv.org/abs/2606.09048)][[Project Page](https://barewave.github.io/)]
+**BareWave: Waveform-Native Flow-Matching Text-to-Speech**  
+**Wei Fan**, Chao-Hong Tan, Qian Chen, Wen Wang, Xiangang Li, Kejiang Chen, Weiming Zhang, Nenghai Yu  
+**AAAI 2027** · [Paper](https://arxiv.org/abs/2606.09048) · [Project Page](https://barewave.github.io/)  
+*Can we generate high-quality speech directly in waveform space without intermediate acoustic representations?*
 
-- De-AntiFake: Rethinking the Protective Perturbations Against Voice Cloning Attacks. _**Wei Fan**, Kejiang Chen, Chang Liu, Weiming Zhang, Nenghai Yu_. (ICML 2025)
-[[Paper](https://arxiv.org/abs/2507.02606)] [[Code](https://github.com/cyberrrange/De-AntiFake)] [[Project Page](https://de-antifake.github.io/)]
+**De-AntiFake: Rethinking the Protective Perturbations Against Voice Cloning Attacks**  
+**Wei Fan**, Kejiang Chen, Chang Liu, Weiming Zhang, Nenghai Yu  
+**ICML 2025** · [Paper](https://arxiv.org/abs/2507.02606) · [Code](https://github.com/cyberrrange/De-AntiFake) · [Project Page](https://de-antifake.github.io/)  
+*How robust are protective perturbations against voice cloning?*
 
-- WavInWav: Time-domain Speech Hiding via Invertible Neural Network. _**Wei Fan**, Kejiang Chen, Xiangkun Wang, Weiming Zhang, Nenghai Yu_.
-(IEEE TDSC 2026) [[Paper](https://arxiv.org/abs/2510.02915)][[Project Page](https://cyberrrange.github.io/project/wavinwav)]
+**WavInWav: Time-domain Speech Hiding via Invertible Neural Network**  
+**Wei Fan**, Kejiang Chen, Xiangkun Wang, Weiming Zhang, Nenghai Yu  
+**IEEE TDSC 2026** · [Paper](https://arxiv.org/abs/2510.02915) · [Project Page](https://cyberrrange.github.io/project/wavinwav)  
+*Can we hide one speech signal inside another while preserving the fidelity of both?*
 
 
 ## Contact
-range@mail.ustc.edu.cn
+
+📧 [range@mail.ustc.edu.cn](mailto:range@mail.ustc.edu.cn) · [Hugging Face](https://huggingface.co/cyberrrange)
+
