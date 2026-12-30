@@ -15,10 +15,10 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 I am currently a PhD student. 
+My previous work spans speech generation, LLM post-training, and trustworthy AI.
 
 <!--Previously, I interned at **Alibaba Token Foundry** and **ByteDance Seed**.-->
 
-My previous work spans speech generation, LLM post-training, and trustworthy AI.
 
 I have **broad research interests** in artificial intelligence. I'm curious about how intelligence emerges through computation, learning, and interaction with the world.
 
