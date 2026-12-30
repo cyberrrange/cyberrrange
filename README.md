@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 I am currently a PhD student. 
-My previous work spans speech generation, LLM post-training, and trustworthy AI.
+My work spans speech generation, LLM post-training, and trustworthy AI.
 
 <!--Previously, I interned at **Alibaba Token Foundry** and **ByteDance Seed**.-->
 
