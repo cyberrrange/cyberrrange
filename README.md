@@ -18,9 +18,9 @@ I am currently a PhD student, expecting to graduate in June 2027.
 
 Previously, I interned at **Alibaba Token Foundry** and **ByteDance Seed**.
 
-I have **broad research interests** in artificial intelligence. My previous work spans speech generation, LLM post-training, and trustworthy AI.
+My previous work spans speech generation, LLM post-training, and trustworthy AI.
 
-I'm curious about how intelligence emerges through computation, learning, and interaction with the world.
+I have **broad research interests** in artificial intelligence. I'm curious about how intelligence emerges through computation, learning, and interaction with the world.
 
 ## Selected Research
 
