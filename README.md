@@ -20,6 +20,8 @@ Previously, I interned at **Alibaba Token Foundry** and **ByteDance Seed**.
 
 I have **broad research interests** in artificial intelligence. My previous work spans speech generation, LLM post-training, and trustworthy AI.
 
+I'm curious about how intelligence emerges through computation, learning, and interaction with the world.
+
 ## Selected Research
 
 **LoOPSD: On-Policy Self-Distillation with Looped Teachers**  
