@@ -27,7 +27,7 @@ I have **broad research interests** in artificial intelligence. I'm curious abou
 **LoOPSD: On-Policy Self-Distillation with Looped Teachers**  
 **Wei Fan**\*, Qingyue Yang\*, Chao-Hong Tan, Qian Chen, Wen Wang, Xiangang Li, Kejiang Chen, Weiming Zhang, Nenghai Yu  
 **ICLR 2027** · [Paper](https://arxiv.org/abs/2610.18162)  
-*Can a language model become its own teacher through additional computation?*
+*Can a language model **iteratively improve itself** without external teachers or privileged information?*
 
 **BareWave: Waveform-Native Flow-Matching Text-to-Speech**  
 **Wei Fan**, Chao-Hong Tan, Qian Chen, Wen Wang, Xiangang Li, Kejiang Chen, Weiming Zhang, Nenghai Yu  
